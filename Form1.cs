@@ -56,7 +56,7 @@ namespace PanelDockTest
                 if(this.Location.Y==0)
                 {
                     Form2Effect.Visible = false;
-                    Form2Effect.Close();
+                    //Form2Effect.Close(); // Form2Effect.Show() and close, causes exception at reopen at repositioning the window
                 }
             }
             if (this.Location.Y > 720 && this.Location.Y < 778) //ohne erkannte Bildschirmaufloesung muessen location Werte angepasst werden je nach Monitor
